@@ -1,0 +1,9 @@
+{
+  "name": "CIVIC TECH",
+  "description": "A comprehensive community reporting tool for roadway, electricity, municipality, and animal rescue issues with a public feed and AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
